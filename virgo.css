@@ -1,0 +1,84 @@
+
+body{
+    background: rgb(238, 231, 231);
+}
+.background-con{
+    background: linear-gradient(to right, purple, red);
+    
+    height: 100vh;
+    color: white;
+    
+    margin: 0;
+
+    width: 100%;
+    height: 115vh;
+    text-align: center;
+    padding: 0.3px;
+    box-sizing: border-box;
+   
+  
+    flex-direction: column;
+
+}
+button{
+    padding: 6px;
+    border: 4px;
+    color: white;
+    background-color: red;
+    cursor: pointer;
+    transition: 0.5s;
+    
+}
+button:hover{
+    color: rgb(27, 96, 156);
+    background-color: white;
+}
+nav{
+    position: absolute;
+    
+
+    
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    margin: 20px;
+    padding-left: 20px ;
+    text-align: center;
+    
+
+}
+nav li{
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    text-align: center;
+    
+
+}
+nav li:hover{
+    color: rgba(6, 2, 61, 0.596);
+
+    
+}
+nav li a{
+    color: white;
+    text-decoration: none;
+}
+nav li a:hover{
+    color: blue;
+}
+
+.word p{
+    text-align: center;
+}
+
+footer{
+    color: white;
+    text-align: center;
+    
+    font-size: 0.9em;
+    padding: 10px;
+    background: linear-gradient(to right, purple, red);
+}
